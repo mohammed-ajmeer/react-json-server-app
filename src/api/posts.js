@@ -1,5 +1,5 @@
 import axios from "axios";
 
 export default axios.create({
-    baseURL:"https://react-json-server-app-q9a2.onrender.com"
+    baseURL:"https://react-json-server-app-q0a2.onrender.com"
 })
