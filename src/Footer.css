@@ -1,0 +1,25 @@
+.footer {
+    background-color: #2563eb;
+    color: #ffffff;
+    text-align: center;
+    padding: 18px 10px;
+    margin-top: 20px;
+}
+
+.footer p {
+    margin: 0;
+    font-size: 14px;
+    font-weight: 500;
+}
+
+@media (max-width: 480px) {
+
+
+    .footer {
+        padding: 15px 8px;
+    }
+
+    .footer p {
+        font-size: 12px;
+    }
+}
